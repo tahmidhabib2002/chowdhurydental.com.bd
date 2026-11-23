@@ -1,8 +1,5 @@
 User-agent: *
 Allow: /
-Disallow: /admin/
-Disallow: /private/
-Disallow: /tmp/
-Disallow: /cgi-bin/
+Disallow: /saad/
 
 Sitemap: https://chowdhurydental.com.bd/sitemap.xml
