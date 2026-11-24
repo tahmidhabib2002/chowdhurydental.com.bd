@@ -10,7 +10,7 @@
 <link rel="alternate" hreflang="bn-BD" href="https://chowdhurydental.com.bd/services.html">
 <link rel="alternate" hreflang="x-default" href="https://chowdhurydental.com.bd/services.html">
 <meta name="author" content="Chowdhury Dental">
-<meta name="theme-color" content="#0D2B42">
+<meta name="theme-color" content="#050E1F">
 <meta name="geo.region" content="BD-07">
 <meta name="geo.placename" content="Lalmohan, Bhola, Bangladesh">
 <meta name="geo.position" content="22.348658;90.730337">
@@ -38,9 +38,12 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@600;700&display=swap">
-<link rel="stylesheet" href="/css/main.css?v=3">
-<script src="/js/main.js?v=3" defer></script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@600;700;800&family=Hind+Siliguri:wght@400;500;600;700&display=swap">
+<script>document.documentElement.classList.add('js-anim');if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.remove('js-anim')</script>
+<link rel="stylesheet" href="/css/main.css?v=7">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+<script src="/js/main.js?v=7" defer></script>
 
 <script type="application/ld+json">
 {
@@ -64,7 +67,7 @@
     "https://chowdhurydental.com.bd/img/opt/og-chowdhury-dental.jpg",
     "https://chowdhurydental.com.bd/img/opt/hero-dental-clinic-lalmohan.webp"
    ],
-   "telephone": "+8801608580002",
+   "telephone": "+8801715586670",
    "email": "info@chowdhurydental.com.bd",
    "foundingDate": "1994",
    "founder": {
@@ -118,21 +121,12 @@
    "contactPoint": [
     {
      "@type": "ContactPoint",
-     "telephone": "+8801608580002",
-     "contactType": "customer service",
-     "areaServed": "BD",
-     "availableLanguage": [
-      "bn",
-      "en"
-     ]
-    },
-    {
-     "@type": "ContactPoint",
      "telephone": "+8801715586670",
      "contactType": "reservations",
      "areaServed": "BD",
      "availableLanguage": [
-      "bn"
+      "bn",
+      "en"
      ]
     }
    ],
@@ -370,16 +364,22 @@
 </head>
 <body>
 <a class="skip-link" href="#main">মূল কনটেন্টে যান</a>
+<div class="preloader" aria-hidden="true">
+  <div class="pl-inner">
+    <svg viewBox="0 0 64 64"><defs><linearGradient id="plg" x1="0" x2="1"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#6366F1"/></linearGradient></defs><path d="M20 8c-7 0-11 5.5-11 12.5 0 5.5 2.2 9.4 4.2 13.8 2.2 5 2.8 12.5 4.4 18.3 1.1 3.9 2.8 6.6 5.5 6.6 4.4 0 4.4-7.2 6-12.7 1.1-3.6 2.8-5.5 4.9-5.5s3.8 1.9 4.9 5.5c1.6 5.5 1.6 12.7 6 12.7 2.7 0 4.4-2.7 5.5-6.6 1.6-5.8 2.2-13.3 4.4-18.3 2-4.4 4.2-8.3 4.2-13.8C59 13.5 55 8 48 8c-5.5 0-8.3 3.3-14 3.3S25.5 8 20 8z"/></svg>
+    <div class="pl-bar"><i></i></div>
+  </div>
+</div>
+<div class="scroll-progress" aria-hidden="true"></div>
 
 <div class="topbar">
   <div class="container">
     <div class="tb-left">
-      <span class="open-status" data-open-status><span class="open-dot"></span><span class="open-text">শনি–বৃহস্পতি খোলা</span></span>
-      <span class="hide-sm"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#clock"></use></svg> শনি–বৃহঃ: সকাল ১০টা–১টা, বিকাল ৪টা–রাত ৮টা</span>
+      <span class="open-status" data-open-status><span class="open-dot"></span><span class="open-text">শনি–বৃহস্পতিবার খোলা</span></span>
+      <span class="hide-sm"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#clock"></use></svg> সকাল ১০টা–দুপুর ১টা · বিকাল ৪টা–রাত ৮টা</span>
     </div>
     <div class="tb-right">
-      <a href="tel:+8801608580002"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#phone"></use></svg> ০১৬০৮-৫৮০০০২</a>
-      <a href="tel:+8801715586670" class="hide-sm"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#phone"></use></svg> ০১৭১৫-৫৮৬৬৭০</a>
+      <a href="tel:+8801715586670"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#phone"></use></svg> ০১৭১৫-৫৮৬৬৭০</a>
       <a href="https://www.facebook.com/Habibur.Rahman.Chowdhury.76" target="_blank" rel="noopener" aria-label="Facebook"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#facebook"></use></svg></a>
     </div>
   </div>
@@ -393,16 +393,16 @@
     <nav aria-label="প্রধান মেনু">
       <ul class="nav-menu">
 <li><a href="/">হোম</a></li>
-<li><a href="/about.html">আমাদের সম্পর্কে</a></li>
+<li><a href="/about.html">আমাদের গল্প</a></li>
 <li><a href="/doctors.html">ডাক্তারগণ</a></li>
-<li><a href="/services.html" aria-current="page">সেবা ও খরচ</a></li>
-<li><a href="/cases.html">কেস স্টাডি</a></li>
+<li><a href="/services.html" aria-current="page">চিকিৎসা ও খরচ</a></li>
+<li><a href="/cases.html">আগে-পরে</a></li>
 <li><a href="/contact.html">যোগাযোগ</a></li>
       </ul>
     </nav>
     <div class="nav-cta">
-      <a href="tel:+8801608580002" class="nav-phone"><span class="ph-ic"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#phone"></use></svg></span><span><small>অ্যাপয়েন্টমেন্ট</small><b>০১৬০৮-৫৮০০০২</b></span></a>
-      <a href="/contact.html#appointment" class="btn btn-primary btn-sm"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#calendar"></use></svg> সিরিয়াল দিন</a>
+      <a href="tel:+8801715586670" class="nav-phone"><span class="ph-ic"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#phone"></use></svg></span><span><small>সিরিয়ালের জন্য</small><b>০১৭১৫-৫৮৬৬৭০</b></span></a>
+      <a href="/contact.html#appointment" class="btn btn-primary btn-sm magnetic"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#calendar"></use></svg> সিরিয়াল নিন</a>
       <button class="menu-toggle" type="button" aria-label="মেনু খুলুন" aria-expanded="false" aria-controls="drawer"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#menu"></use></svg></button>
     </div>
   </div>
@@ -416,25 +416,28 @@
   </div>
   <nav aria-label="মোবাইল মেনু">
 <a href="/">হোম<svg class="icon" aria-hidden="true"><use href="/img/icons.svg#arrow-right"></use></svg></a>
-<a href="/about.html">আমাদের সম্পর্কে<svg class="icon" aria-hidden="true"><use href="/img/icons.svg#arrow-right"></use></svg></a>
+<a href="/about.html">আমাদের গল্প<svg class="icon" aria-hidden="true"><use href="/img/icons.svg#arrow-right"></use></svg></a>
 <a href="/doctors.html">ডাক্তারগণ<svg class="icon" aria-hidden="true"><use href="/img/icons.svg#arrow-right"></use></svg></a>
-<a href="/services.html" aria-current="page">সেবা ও খরচ<svg class="icon" aria-hidden="true"><use href="/img/icons.svg#arrow-right"></use></svg></a>
-<a href="/cases.html">কেস স্টাডি<svg class="icon" aria-hidden="true"><use href="/img/icons.svg#arrow-right"></use></svg></a>
+<a href="/services.html" aria-current="page">চিকিৎসা ও খরচ<svg class="icon" aria-hidden="true"><use href="/img/icons.svg#arrow-right"></use></svg></a>
+<a href="/cases.html">আগে-পরে<svg class="icon" aria-hidden="true"><use href="/img/icons.svg#arrow-right"></use></svg></a>
 <a href="/contact.html">যোগাযোগ<svg class="icon" aria-hidden="true"><use href="/img/icons.svg#arrow-right"></use></svg></a>
   </nav>
   <div class="drawer-foot">
-    <a href="tel:+8801608580002" class="btn btn-primary btn-block"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#phone"></use></svg> কল করুন: ০১৬০৮-৫৮০০০২</a>
-    <a href="/contact.html#appointment" class="btn btn-ghost btn-block"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#calendar"></use></svg> অনলাইনে সিরিয়াল</a>
+    <a href="tel:+8801715586670" class="btn btn-primary btn-block"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#phone"></use></svg> ০১৭১৫-৫৮৬৬৭০</a>
+    <a href="/contact.html#appointment" class="btn btn-glass btn-block"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#calendar"></use></svg> অনলাইনে সিরিয়াল</a>
     <p><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#clock"></use></svg> শনি–বৃহঃ ১০টা–১টা ও ৪টা–৮টা · শুক্রবার বন্ধ</p>
   </div>
 </aside>
 
 <main id="main">
-<section class="page-hero">
+<section class="page-hero dark">
+  <div class="grid-bg" aria-hidden="true"></div>
+  <span class="orb o1" aria-hidden="true"></span><span class="orb o2" aria-hidden="true"></span>
+  <div class="tooth-deco" aria-hidden="true"><svg viewBox="0 0 64 64"><defs><linearGradient id="tdg" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#6366F1"/></linearGradient></defs><path fill="url(#tdg)" fill-opacity=".12" stroke="url(#tdg)" stroke-width="1.4" d="M20 8c-7 0-11 5.5-11 12.5 0 5.5 2.2 9.4 4.2 13.8 2.2 5 2.8 12.5 4.4 18.3 1.1 3.9 2.8 6.6 5.5 6.6 4.4 0 4.4-7.2 6-12.7 1.1-3.6 2.8-5.5 4.9-5.5s3.8 1.9 4.9 5.5c1.6 5.5 1.6 12.7 6 12.7 2.7 0 4.4-2.7 5.5-6.6 1.6-5.8 2.2-13.3 4.4-18.3 2-4.4 4.2-8.3 4.2-13.8C59 13.5 55 8 48 8c-5.5 0-8.3 3.3-14 3.3S25.5 8 20 8z"/></svg></div>
   <div class="container">
-    <ol class="crumbs" aria-label="ব্রেডক্রাম্ব"><li><a href="/">হোম</a></li><li aria-current="page">সেবা ও খরচ</li></ol>
-    <h1>আমাদের সেবা ও চিকিৎসা খরচ</h1>
-    <p>আধুনিক প্রযুক্তিতে বিশ্বমানের ডেন্টাল চিকিৎসা — স্বচ্ছ খরচে, লালমোহন ও চরফ্যাশনে।</p>
+    <ol class="crumbs" aria-label="ব্রেডক্রাম্ব"><li><a href="/">হোম</a></li><li aria-current="page">চিকিৎসা ও খরচ</li></ol>
+    <h1>চিকিৎসা ও <span class="text-grad">খরচ</span></h1>
+    <p>কোন চিকিৎসা কখন দরকার, কতক্ষণ লাগে আর খরচ কত — সব খোলাখুলি এখানে।</p>
   </div>
 </section>
 
@@ -442,9 +445,9 @@
   <div class="container">
     <ul>
       <li><a href="#root-canal"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#root"></use></svg> রুট ক্যানেল</a></li>
-      <li><a href="#crown-bridge"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#crown"></use></svg> ক্রাউন ও ব্রিজ</a></li>
+      <li><a href="#crown-bridge"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#crown"></use></svg> ক্যাপ ও ব্রিজ</a></li>
       <li><a href="#extraction"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#scalpel"></use></svg> দাঁত তোলা</a></li>
-      <li><a href="#whitening"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#sparkle"></use></svg> সাদাকরণ ও স্কেলিং</a></li>
+      <li><a href="#whitening"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#sparkle"></use></svg> স্কেলিং ও সাদা করা</a></li>
       <li><a href="#kids"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#child"></use></svg> শিশু ডেন্টাল</a></li>
       <li><a href="#general"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#tooth"></use></svg> চেকআপ ও ফিলিং</a></li>
       <li><a href="#pricing"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#wallet"></use></svg> খরচের তালিকা</a></li>
@@ -458,7 +461,7 @@
     <article class="svc-detail" id="root-canal">
       <div>
         <h2><span class="svc-ic"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#root"></use></svg></span>রুট ক্যানেল ট্রিটমেন্ট</h2>
-        <p>দাঁতের গভীরে ক্যাভিটি বা সংক্রমণ হয়ে নার্ভ আক্রান্ত হলে দাঁত না তুলে বাঁচানোর আধুনিক পদ্ধতি হলো রুট ক্যানেল। আমরা এন্ডোমোটর দিয়ে দ্রুত ও নিখুঁতভাবে দাঁতের ক্যানেল পরিষ্কার করি — বেশিরভাগ ক্ষেত্রে প্রায় ১ ঘণ্টায় সম্পূর্ণ ব্যথামুক্ত চিকিৎসা।</p>
+        <p>পোকা খেতে খেতে দাঁতের ভেতরের নার্ভ পর্যন্ত সংক্রমণ পৌঁছালে আগে দাঁত তুলে ফেলতে হতো। এখন রুট ক্যানেল করে দাঁতটা বাঁচানো যায়। এন্ডোমোটর মেশিনে কাজ হয় বলে বেশিরভাগ সময় এক ঘণ্টার মতো লাগে, আর দাঁত অবশ থাকায় ব্যথা টের পাবেন না।</p>
         <h3>কখন রুট ক্যানেল দরকার?</h3>
         <ul class="check-list">
           <li><span class="ck"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"></use></svg></span><div>ঠান্ডা-গরমে দাঁতে দীর্ঘক্ষণ তীব্র ব্যথা</div></li>
@@ -470,33 +473,33 @@
         <div class="meta-row"><span>খরচ</span><b>৳ ৩,৫০০ – ১০,০০০</b></div>
         <div class="meta-row"><span>সময়</span><b>১–২ সেশন</b></div>
         <div class="meta-row"><span>বিশেষত্ব</span><b>এন্ডোমোটর, ব্যথামুক্ত</b></div>
-        <a href="/contact.html#appointment" class="btn btn-primary btn-block">অ্যাপয়েন্টমেন্ট নিন</a>
+        <a href="/contact.html#appointment" class="btn btn-primary btn-block">সিরিয়াল নিন</a>
       </aside>
     </article>
 
     <article class="svc-detail" id="crown-bridge">
       <div>
-        <h2><span class="svc-ic"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#crown"></use></svg></span>ক্রাউন ও ব্রিজ</h2>
-        <p>ভাঙা, ক্ষয়ে যাওয়া বা রুট ক্যানেল করা দাঁত মজবুত ও সুন্দর রাখতে ক্রাউন এবং হারানো দাঁতের জায়গা পূরণে ব্রিজ সবচেয়ে টেকসই সমাধান। প্রয়োজন ও বাজেট অনুযায়ী জিরকোনিয়া মাল্টি লেয়ার, পোর্সেলিন ও মেটাল ক্রাউন দেওয়া হয়।</p>
-        <h3>কেন আমাদের ক্রাউন?</h3>
+        <h2><span class="svc-ic"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#crown"></use></svg></span>ক্যাপ (ক্রাউন) ও ব্রিজ</h2>
+        <p>ভাঙা, ক্ষয়ে যাওয়া বা রুট ক্যানেল করা দাঁতের ওপর ক্যাপ (ক্রাউন) বসালে দাঁত আবার মজবুত হয়। আর হারানো দাঁতের জায়গা ভরাতে ব্রিজ। বাজেট আর পছন্দ অনুযায়ী জিরকোনিয়া, পোর্সেলিন বা মেটাল — যেটা আপনার জন্য ভালো, সেটাই পরামর্শ দেব।</p>
+        <h3>কোন ক্যাপ কেমন?</h3>
         <ul class="check-list">
           <li><span class="ck"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"></use></svg></span><div><b>জিরকোনিয়া মাল্টি লেয়ার</b><span>১৫ বছরের ওয়ারেন্টি, শক্তিশালী ও প্রাকৃতিক</span></div></li>
-          <li><span class="ck"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"></use></svg></span><div><b>পোর্সেলিন ক্রাউন</b><span>দাঁতের প্রাকৃতিক রঙের সাথে মিলিয়ে</span></div></li>
-          <li><span class="ck"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"></use></svg></span><div><b>স্মাইল মেকওভার</b><span>একাধিক ক্রাউন দিয়ে পুরো হাসির পরিবর্তন</span></div></li>
+          <li><span class="ck"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"></use></svg></span><div><b>পোর্সেলিন ক্যাপ</b><span>দাঁতের প্রাকৃতিক রঙের সাথে মিলিয়ে</span></div></li>
+          <li><span class="ck"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"></use></svg></span><div><b>স্মাইল মেকওভার</b><span>একাধিক ক্যাপ দিয়ে পুরো হাসির পরিবর্তন</span></div></li>
         </ul>
       </div>
       <aside class="meta-card">
         <div class="meta-row"><span>খরচ</span><b>৳ ২,৫০০ – ২০,০০০</b></div>
         <div class="meta-row"><span>সময়</span><b>২–৩ সেশন</b></div>
         <div class="meta-row"><span>ওয়ারেন্টি</span><b>জিরকোনিয়ায় ১৫ বছর</b></div>
-        <a href="/contact.html#appointment" class="btn btn-primary btn-block">অ্যাপয়েন্টমেন্ট নিন</a>
+        <a href="/contact.html#appointment" class="btn btn-primary btn-block">সিরিয়াল নিন</a>
       </aside>
     </article>
 
     <article class="svc-detail" id="extraction">
       <div>
         <h2><span class="svc-ic"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#scalpel"></use></svg></span>দাঁত তোলা ও ওরাল সার্জারি</h2>
-        <p>নষ্ট দাঁত, আক্কেল দাঁত কিংবা বাঁকা হয়ে গজানো (ইমপ্যাক্টেড) মোলার — ব্যথামুক্ত পদ্ধতিতে নিরাপদে তোলা হয়। জটিল ক্ষেত্রে অভিজ্ঞ ডাক্তারদের টিম এবং আধুনিক লেজার প্রযুক্তি ব্যবহার করা হয়, ফলে রক্তপাত কম ও আরোগ্য দ্রুত হয়।</p>
+        <p>যে দাঁত আর বাঁচানো যায় না, আক্কেল দাঁত বা বাঁকা হয়ে মাড়ির ভেতরে আটকে থাকা দাঁত — দাঁত অবশ করে নিরাপদে তোলা হয়। জটিল ক্ষেত্রে কয়েকজন ডাক্তার একসাথে কাজ করেন, প্রয়োজনে লেজার ব্যবহার হয়, তাই রক্তপাত কম আর তাড়াতাড়ি সেরে ওঠেন।</p>
         <ul class="check-list">
           <li><span class="ck"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"></use></svg></span><div>আক্কেল দাঁত ও ইমপ্যাক্টেড মোলার এক্সট্রাকশন</div></li>
           <li><span class="ck"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"></use></svg></span><div>লেজার প্রযুক্তিতে মাইনর সার্জারি</div></li>
@@ -507,14 +510,14 @@
         <div class="meta-row"><span>খরচ</span><b>৳ ৫০০ – ৪০,০০০</b></div>
         <div class="meta-row"><span>সময়</span><b>সাধারণত ৩০ মিনিট</b></div>
         <div class="meta-row"><span>নোট</span><b>জটিলতা অনুযায়ী খরচ</b></div>
-        <a href="/contact.html#appointment" class="btn btn-primary btn-block">অ্যাপয়েন্টমেন্ট নিন</a>
+        <a href="/contact.html#appointment" class="btn btn-primary btn-block">সিরিয়াল নিন</a>
       </aside>
     </article>
 
     <article class="svc-detail" id="whitening">
       <div>
-        <h2><span class="svc-ic"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#sparkle"></use></svg></span>দাঁত সাদাকরণ ও স্কেলিং</h2>
-        <p>চা, পান, ধূমপান বা বয়সের কারণে দাঁতে দাগ ও পাথর জমে। স্কেলিং ও পলিশিং-এ দাঁতের পাথর দূর হয় এবং মাড়ি সুস্থ থাকে; টিথ হোয়াইটেনিং-এ ফিরে আসে উজ্জ্বল হাসি।</p>
+        <h2><span class="svc-ic"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#sparkle"></use></svg></span>স্কেলিং ও দাঁত সাদা করা</h2>
+        <p>চা, পান, সিগারেট বা বয়সের সাথে দাঁতে হলদে দাগ আর পাথর জমে। স্কেলিং করলে পাথর উঠে যায়, মাড়ি থেকে রক্ত পড়া আর মুখের গন্ধ কমে। আর হোয়াইটেনিং করলে দাঁত কয়েক শেড সাদা হয়।</p>
         <ul class="check-list">
           <li><span class="ck"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"></use></svg></span><div>দাঁত পরিষ্কার ও পাথর দূরীকরণ</div></li>
           <li><span class="ck"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"></use></svg></span><div>মুখের দুর্গন্ধ ও মাড়ি থেকে রক্ত পড়া কমায়</div></li>
@@ -525,14 +528,14 @@
         <div class="meta-row"><span>স্কেলিং</span><b>৳ ১,৫০০ / ২,০০০</b></div>
         <div class="meta-row"><span>সাদাকরণ</span><b>৳ ১,৫০০ – ৮,০০০</b></div>
         <div class="meta-row"><span>সময়</span><b>১ সেশন</b></div>
-        <a href="/contact.html#appointment" class="btn btn-primary btn-block">অ্যাপয়েন্টমেন্ট নিন</a>
+        <a href="/contact.html#appointment" class="btn btn-primary btn-block">সিরিয়াল নিন</a>
       </aside>
     </article>
 
     <article class="svc-detail" id="kids">
       <div>
         <h2><span class="svc-ic"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#child"></use></svg></span>শিশুদের দাঁতের চিকিৎসা</h2>
-        <p>বাচ্চাদের দাঁতের জন্য দরকার বিশেষ যত্ন ও ধৈর্য। ভীতিমুক্ত, বন্ধুসুলভ পরিবেশে আমরা শিশুদের চিকিৎসা করি, যাতে ডেন্টাল চেয়ার নিয়ে তাদের ভয় না থাকে।</p>
+        <p>বাচ্চাদের দাঁতের চিকিৎসায় দরকার ধৈর্য। আমরা গল্প করে, ভয় না দেখিয়ে কাজ করি — যাতে ছোটবেলা থেকেই ডেন্টাল চেয়ার নিয়ে ভয় না জন্মায়।</p>
         <ul class="check-list two">
           <li><span class="ck"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"></use></svg></span><div>দুধ দাঁত তোলা</div></li>
           <li><span class="ck"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"></use></svg></span><div>ফ্লোরাইড অ্যাপ্লাই</div></li>
@@ -544,14 +547,14 @@
         <div class="meta-row"><span>খরচ</span><b>৳ ৩০০ – ২,৫০০</b></div>
         <div class="meta-row"><span>সময়</span><b>প্রায় ২০ মিনিট</b></div>
         <div class="meta-row"><span>পরিবেশ</span><b>ভীতিমুক্ত</b></div>
-        <a href="/contact.html#appointment" class="btn btn-primary btn-block">অ্যাপয়েন্টমেন্ট নিন</a>
+        <a href="/contact.html#appointment" class="btn btn-primary btn-block">সিরিয়াল নিন</a>
       </aside>
     </article>
 
     <article class="svc-detail" id="general">
       <div>
         <h2><span class="svc-ic"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#tooth"></use></svg></span>চেকআপ, ফিলিং ও এক্স-রে</h2>
-        <p>প্রতি ৬ মাসে একবার দাঁত পরীক্ষা করালে ছোট সমস্যা বড় হওয়ার আগেই ধরা পড়ে। ক্যাভিটি ফিলিং ও ডিজিটাল এক্স-রের মাধ্যমে দাঁতের গভীরের সমস্যাও সঠিকভাবে নির্ণয় করা হয়।</p>
+        <p>ছয় মাসে একবার দাঁত দেখালে ছোট পোকা ফিলিং দিয়েই সারে — রুট ক্যানেল পর্যন্ত যেতে হয় না। ডিজিটাল এক্স-রেতে চোখে না দেখা সমস্যাও ধরা পড়ে।</p>
         <ul class="check-list">
           <li><span class="ck"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"></use></svg></span><div>দাঁতের নিয়মিত চেকআপ ও পরামর্শ</div></li>
           <li><span class="ck"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"></use></svg></span><div>ক্যাভিটি ফিলিং</div></li>
@@ -562,7 +565,7 @@
         <div class="meta-row"><span>চেকআপ</span><b>৳ ২০০</b></div>
         <div class="meta-row"><span>ডিজিটাল এক্স-রে</span><b>৳ ৩০০</b></div>
         <div class="meta-row"><span>ফিলিং</span><b>৳ ৫০০ থেকে</b></div>
-        <a href="/contact.html#appointment" class="btn btn-primary btn-block">অ্যাপয়েন্টমেন্ট নিন</a>
+        <a href="/contact.html#appointment" class="btn btn-primary btn-block">সিরিয়াল নিন</a>
       </aside>
     </article>
   </div>
@@ -570,12 +573,12 @@
 
 <section class="section" id="pricing">
   <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">স্বচ্ছ খরচ</span>
-      <h2>চিকিৎসা <em class="accent">খরচের তালিকা</em></h2>
-      <p>খরচ দাঁতের অবস্থা ও ম্যাটেরিয়াল অনুযায়ী কম-বেশি হতে পারে; চিকিৎসার আগেই চূড়ান্ত খরচ জানানো হয়।</p>
+    <div class="section-head" data-anim="up">
+      <span class="eyebrow">খরচের তালিকা</span>
+      <h2>কোন চিকিৎসায় কত খরচ</h2>
+      <p>দাঁতের অবস্থা আর ম্যাটেরিয়াল অনুযায়ী খরচ কিছুটা কম-বেশি হতে পারে। তবে চিকিৎসা শুরুর আগেই মোট খরচ জানিয়ে দেওয়া হয়।</p>
     </div>
-    <div class="reveal" style="overflow-x:auto">
+    <div data-anim="up" style="overflow-x:auto">
       <table class="price-table">
         <thead><tr><th scope="col">চিকিৎসা</th><th scope="col">খরচ (টাকা)</th></tr></thead>
         <tbody>
@@ -586,7 +589,7 @@
           <tr><td>স্কেলিং ও পলিশিং</td><td>৳ ১,৫০০ / ২,০০০</td></tr>
           <tr><td>দাঁত সাদাকরণ (টিথ হোয়াইটেনিং)</td><td>৳ ১,৫০০ – ৮,০০০</td></tr>
           <tr><td>রুট ক্যানেল ট্রিটমেন্ট<small>১–২ সেশন, এন্ডোমোটর</small></td><td>৳ ৩,৫০০ – ১০,০০০</td></tr>
-          <tr><td>ক্রাউন ও ব্রিজ<small>মেটাল, পোর্সেলিন, জিরকোনিয়া মাল্টি লেয়ার</small></td><td>৳ ২,৫০০ – ২০,০০০</td></tr>
+          <tr><td>ক্যাপ (ক্রাউন) ও ব্রিজ<small>মেটাল, পোর্সেলিন, জিরকোনিয়া মাল্টি লেয়ার</small></td><td>৳ ২,৫০০ – ২০,০০০</td></tr>
           <tr><td>দাঁত তোলা ও ওরাল সার্জারি<small>সাধারণ থেকে জটিল সার্জারি</small></td><td>৳ ৫০০ – ৪০,০০০</td></tr>
           <tr><td>শিশুদের দাঁতের চিকিৎসা</td><td>৳ ৩০০ – ২,৫০০</td></tr>
         </tbody>
@@ -597,12 +600,12 @@
 
 <section class="section bg-white" id="packages">
   <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">স্পেশাল প্যাকেজ</span>
-      <h2>সাশ্রয়ী মূল্যে <em class="accent">কম্বো অফার</em></h2>
+    <div class="section-head" data-anim="up">
+      <span class="eyebrow">প্যাকেজ</span>
+      <h2>একসাথে নিলে কম খরচ</h2>
     </div>
-    <div class="pkg-grid">
-      <div class="pkg reveal">
+    <div class="pkg-grid" data-stagger>
+      <div class="pkg" data-tilt="6">
         <h3>বেসিক প্যাক</h3>
         <div class="pkg-price"><b>৳ ২,৫০০</b><s>৳ ৩,৫০০</s></div>
         <small>প্রতিরোধমূলক যত্ন</small>
@@ -611,9 +614,9 @@
           <li><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"></use></svg> স্কেলিং ও পলিশিং</li>
           <li><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"></use></svg> ১টি ফিলিং</li>
         </ul>
-        <a href="/contact.html#appointment" class="btn btn-ghost btn-block">বুক করুন</a>
+        <a href="/contact.html#appointment" class="btn btn-ghost btn-block">এটা নেব</a>
       </div>
-      <div class="pkg featured reveal d1">
+      <div class="pkg featured" data-tilt="6">
         <span class="ribbon">জনপ্রিয়</span>
         <h3>রুট ক্যানেল প্যাকেজ</h3>
         <div class="pkg-price"><b>৳ ৬,০০০</b><s>৳ ৮,০০০</s></div>
@@ -621,20 +624,20 @@
         <ul>
           <li><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"></use></svg> ১টি দাঁতে রুট ক্যানেল চিকিৎসা</li>
           <li><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"></use></svg> ১টি ফিলিং</li>
-          <li><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"></use></svg> ১টি পোর্সেলিন ক্রাউন</li>
+          <li><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"></use></svg> ১টি পোর্সেলিন ক্যাপ</li>
         </ul>
-        <a href="/contact.html#appointment" class="btn btn-light btn-block">বুক করুন</a>
+        <a href="/contact.html#appointment" class="btn btn-light btn-block">এটা নেব</a>
       </div>
-      <div class="pkg reveal d2">
+      <div class="pkg" data-tilt="6">
         <h3>স্মাইল প্যাক</h3>
         <div class="pkg-price"><b>৳ ১৫,০০০</b><s>৳ ২০,০০০</s></div>
         <small>কসমেটিক মেকওভার</small>
         <ul>
           <li><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"></use></svg> টিথ হোয়াইটেনিং</li>
-          <li><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"></use></svg> ১টি জিরকোনিয়া মাল্টি লেয়ার ক্রাউন</li>
+          <li><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"></use></svg> ১টি জিরকোনিয়া মাল্টি লেয়ার ক্যাপ</li>
           <li><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#check"></use></svg> ৬ মাস ফলো-আপ</li>
         </ul>
-        <a href="/contact.html#appointment" class="btn btn-ghost btn-block">বুক করুন</a>
+        <a href="/contact.html#appointment" class="btn btn-ghost btn-block">এটা নেব</a>
       </div>
     </div>
   </div>
@@ -643,32 +646,33 @@
 
 <footer class="footer">
   <div class="container">
+    <div class="footer-big" aria-hidden="true">Chowdhury Dental</div>
     <div class="footer-grid">
       <div>
         <a href="/" class="footer-logo"><img src="/img/opt/chowdhury-dental-logo.webp" alt="Chowdhury Dental" width="480" height="357" loading="lazy"></a>
-        <p>১৯৯৪ সাল থেকে লালমোহন ও ভোলা জেলার মানুষের আস্থার ডেন্টাল ক্লিনিক। আধুনিক যন্ত্রপাতি, জীবাণুমুক্ত পরিবেশ আর অভিজ্ঞ হাতে ব্যথামুক্ত চিকিৎসা।</p>
+        <p>১৯৯৪ সাল থেকে লালমোহনে। তিন প্রজন্মের রোগীর বিশ্বাস নিয়ে আজও আমরা একই যত্নে আপনার হাসি আগলে রাখি।</p>
         <div class="socials">
           <a href="https://www.facebook.com/Habibur.Rahman.Chowdhury.76" target="_blank" rel="noopener" aria-label="Facebook"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#facebook"></use></svg></a>
           <a href="https://wa.me/qr/YBLBD6Q5GWYIN1" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#whatsapp"></use></svg></a>
-          <a href="tel:+8801608580002" aria-label="ফোন করুন"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#phone"></use></svg></a>
+          <a href="tel:+8801715586670" aria-label="ফোন করুন"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#phone"></use></svg></a>
         </div>
       </div>
       <div>
-        <h4>সেবাসমূহ</h4>
+        <h4>চিকিৎসা</h4>
         <ul>
-          <li><a href="/services.html#root-canal">রুট ক্যানেল ট্রিটমেন্ট</a></li>
-          <li><a href="/services.html#crown-bridge">জিরকোনিয়া ও পোর্সেলিন ক্রাউন</a></li>
-          <li><a href="/services.html#extraction">দাঁত তোলা ও ওরাল সার্জারি</a></li>
-          <li><a href="/services.html#whitening">দাঁত সাদাকরণ ও স্কেলিং</a></li>
-          <li><a href="/services.html#kids">শিশুদের দাঁতের চিকিৎসা</a></li>
-          <li><a href="/services.html#pricing">চিকিৎসা খরচের তালিকা</a></li>
+          <li><a href="/services.html#root-canal">রুট ক্যানেল</a></li>
+          <li><a href="/services.html#crown-bridge">জিরকোনিয়া ও পোর্সেলিন ক্যাপ</a></li>
+          <li><a href="/services.html#extraction">দাঁত তোলা ও সার্জারি</a></li>
+          <li><a href="/services.html#whitening">স্কেলিং ও দাঁত সাদা করা</a></li>
+          <li><a href="/services.html#kids">শিশুদের দাঁত</a></li>
+          <li><a href="/services.html#pricing">খরচের তালিকা</a></li>
         </ul>
       </div>
       <div>
-        <h4>যোগাযোগ</h4>
+        <h4>চেম্বার</h4>
         <ul class="f-contact">
           <li><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#pin"></use></svg><span>মোল্লা জামে মসজিদের ২য় তলা, আরজু হোটেলের সামনে, সদর রোড, লালমোহন, ভোলা-৮৩৩০</span></li>
-          <li><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#phone"></use></svg><span><a href="tel:+8801608580002">০১৬০৮-৫৮০০০২</a>, <a href="tel:+8801715586670">০১৭১৫-৫৮৬৬৭০</a></span></li>
+          <li><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#phone"></use></svg><a href="tel:+8801715586670">০১৭১৫-৫৮৬৬৭০</a></li>
           <li><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#mail"></use></svg><a href="mailto:info@chowdhurydental.com.bd">info@chowdhurydental.com.bd</a></li>
           <li><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#pin"></use></svg><span>চরফ্যাশন শাখা: রতন প্লাজা, সদর রোড · <a href="tel:+8801711042795">০১৭১১-০৪২৭৯৫</a></span></li>
         </ul>
@@ -676,16 +680,16 @@
       <div>
         <h4>দ্রুত লিংক</h4>
         <ul>
-          <li><a href="/about.html">আমাদের সম্পর্কে</a></li>
+          <li><a href="/about.html">আমাদের গল্প</a></li>
           <li><a href="/doctors.html">ডাক্তারগণ</a></li>
-          <li><a href="/cases.html">কেস স্টাডি</a></li>
-          <li><a href="/#faq">সাধারণ প্রশ্নোত্তর</a></li>
-          <li><a href="/contact.html#appointment">অ্যাপয়েন্টমেন্ট</a></li>
+          <li><a href="/cases.html">আগে-পরে ছবি</a></li>
+          <li><a href="/#faq">প্রশ্ন ও উত্তর</a></li>
+          <li><a href="/contact.html#appointment">সিরিয়াল নিন</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© <span data-year>২০২৬</span> চৌধুরী ডেন্টাল (Chowdhury Dental), লালমোহন, ভোলা। সর্বস্বত্ব সংরক্ষিত।</span>
+      <span>© <span data-year>২০২৬</span> চৌধুরী ডেন্টাল, লালমোহন, ভোলা। সর্বস্বত্ব সংরক্ষিত।</span>
       <span>Developed by <b>Tahmid Habib</b></span>
     </div>
   </div>
@@ -694,12 +698,12 @@
 <div class="fab-stack">
   <button class="fab fab-top" type="button" aria-label="উপরে যান"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#arrow-up"></use></svg></button>
   <a class="fab fab-wa" href="https://wa.me/qr/YBLBD6Q5GWYIN1" target="_blank" rel="noopener" aria-label="WhatsApp-এ মেসেজ দিন"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#whatsapp"></use></svg></a>
-  <a class="fab fab-call" href="tel:+8801608580002" aria-label="ফোন করুন"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#phone"></use></svg></a>
+  <a class="fab fab-call" href="tel:+8801715586670" aria-label="ফোন করুন"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#phone"></use></svg></a>
 </div>
 
 <nav class="mobile-bar" aria-label="দ্রুত যোগাযোগ">
   <a href="https://wa.me/qr/YBLBD6Q5GWYIN1" class="wa" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#whatsapp"></use></svg>WhatsApp</a>
-  <a href="tel:+8801608580002" class="call"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#phone"></use></svg>কল করুন</a>
+  <a href="tel:+8801715586670" class="call"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#phone"></use></svg>কল করুন</a>
   <a href="/contact.html#appointment"><svg class="icon" aria-hidden="true"><use href="/img/icons.svg#calendar"></use></svg>সিরিয়াল</a>
 </nav>
 </body>

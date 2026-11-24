@@ -3,7 +3,7 @@
     "public": ".",
     "ignore": ["firebase.json", "**/.*", "**/node_modules/**", "README.md"],
     "headers": [
-      {"source": "**/*.@(webp|jpg|jpeg|png|svg|ico|woff2)", "headers": [{"key": "Cache-Control", "value": "public, max-age=2592000"}]},
+      {"source": "**/*.@(webp|jpg|jpeg|png|svg|ico|woff2|glb|mp4)", "headers": [{"key": "Cache-Control", "value": "public, max-age=2592000"}]},
       {"source": "**/*.@(css|js)", "headers": [{"key": "Cache-Control", "value": "public, max-age=604800"}]},
       {"source": "**/*.html", "headers": [{"key": "Cache-Control", "value": "public, max-age=300, must-revalidate"}]},
       {"source": "**", "headers": [
